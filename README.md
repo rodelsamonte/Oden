@@ -1,4 +1,4 @@
-<h1 Welcome to my profile </h1>
+<h1 align="cennter">Welcome to my profile </h1>
 ### Hi there 👋
 * 👂 My name is Rodel V. Samonte II
 * 👩 Pronouns: HE
